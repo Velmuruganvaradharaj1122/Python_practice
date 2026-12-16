@@ -8,7 +8,7 @@ def mergesort(a):
         i = j = 0
         k = 0
         while i < len(l) and j < len(r):
-            if l[i] < r[j]:
+            if l[i] <= r[j]:
                 a[k] = l[i]
                 i += 1
             else:
@@ -23,9 +23,11 @@ def mergesort(a):
             a[k] = r[j]
             j += 1
             k += 1
-a = []
-n = int(input("Enter the number of elements: "))
-for _ in range(n):
-    a.append(int(input()))
-mergesort(a)
-print("Sorted array:", a)
+
+if __name__ == '__main__':
+    a = []
+    n = int(input("Enter the number of elements: "))
+    for _ in range(n):
+        a.append(int(input()))
+    mergesort(a)
+    print("Sorted array:", a)
